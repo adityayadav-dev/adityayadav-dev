@@ -10,11 +10,11 @@
 <p align="center">
  
   
-  <a href="https://www.linkedin.com/in/adityayadav-dev/" target="_blank">
+  <!--  <a href="https://www.linkedin.com/in/adityayadav-dev/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   
-  <!-- your comment here <a href="https://adityayadav-dev.github.io/portfolio-website/" target="_blank">
+ your comment here <a href="https://adityayadav-dev.github.io/portfolio-website/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>-->
 </p>
